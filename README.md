@@ -1,6 +1,6 @@
-# The Wandering Journal
+# Noor & Elsewhere
 
-A personal travel blog built with [Hugo](https://gohugo.io), deployed to GitHub Pages.
+An independent editorial journal — the world, through a different lens. Travel, hotels, culture, places. Built with [Hugo](https://gohugo.io), deployed to GitHub Pages.
 
 **Live site:** https://pentestqual.github.io/wandering-journal/
 
@@ -45,7 +45,7 @@ Write in Markdown (`##` for headings, `>` for quotes, `-` for lists). Add photos
 
 - **Introduction** — `content/introduction.md` (photo: replace `static/images/profile.svg`)
 - **Destination descriptions** — `content/destinations/japan/_index.md` (create one per destination)
-- **Blog name, hero text** — `hugo.toml` (`title`, `params.heroLine1`, `params.heroLine2`, `params.heroSub`)
+- **Brand name, tagline, topics line** — `hugo.toml` (`title`, `params.heroLine1`, `params.heroLine2`, `params.heroSub`, `params.topics`)
 - **Colors and fonts** — CSS variables at the top of `static/css/main.css`
 - **Cover art** — replace the SVG posters in `static/images/covers/` with real photos (same filenames, or update each entry's `cover` field)
 

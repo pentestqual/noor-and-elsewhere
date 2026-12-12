@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
   <defs>
     <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2A3152"/>
-      <stop offset="1" stop-color="#8A6E9C"/>
+      <stop offset="0" stop-color="#5C5348"/>
+      <stop offset="1" stop-color="#8A7C66"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#s)"/>
-  <circle cx="250" cy="160" r="62" fill="#F4E9C9"/>
-  <circle cx="250" cy="160" r="62" fill="none" stroke="#F4E9C9" stroke-opacity="0.25" stroke-width="20"/>
-  <path d="M980 140 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4 Z" fill="#F4E9C9" opacity="0.9"/>
-  <path d="M700 90 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 Z" fill="#F4E9C9" opacity="0.7"/>
-  <path d="M0 630 L0 480 Q200 420 400 480 T800 480 T1200 470 L1200 630 Z" fill="#141A2E"/>
-  <rect x="740" y="180" width="18" height="300" fill="#141A2E"/>
-  <path d="M749 180 L720 210 L778 210 Z" fill="#141A2E"/>
-  <circle cx="749" cy="210" r="24" fill="none" stroke="#FF5C35" stroke-width="10"/>
-  <path d="M749 140 L749 180" stroke="#141A2E" stroke-width="8"/>
-  <path d="M60 630 L60 560 L220 500 L380 560 L540 500 L700 560 L860 500 L1020 560 L1180 500 L1180 630 Z" fill="#1B2433"/>
-  <rect x="300" y="520" width="14" height="10" fill="#FFC53D"/><rect x="420" y="520" width="14" height="10" fill="#FFC53D"/><rect x="620" y="520" width="14" height="10" fill="#FFC53D"/><rect x="900" y="520" width="14" height="10" fill="#FFC53D"/>
-  <rect x="360" y="550" width="12" height="8" fill="#FFC53D" opacity="0.8"/><rect x="480" y="550" width="12" height="8" fill="#FFC53D" opacity="0.8"/>
+  <circle cx="250" cy="160" r="62" fill="#EDE5D4"/>
+  <circle cx="250" cy="160" r="62" fill="none" stroke="#EDE5D4" stroke-opacity="0.25" stroke-width="20"/>
+  <path d="M980 140 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4 Z" fill="#E7DCC4" opacity="0.9"/>
+  <path d="M700 90 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 Z" fill="#E7DCC4" opacity="0.7"/>
+  <path d="M0 630 L0 480 Q200 420 400 480 T800 480 T1200 470 L1200 630 Z" fill="#241F16"/>
+  <rect x="740" y="180" width="18" height="300" fill="#241F16"/>
+  <path d="M749 180 L720 210 L778 210 Z" fill="#241F16"/>
+  <circle cx="749" cy="210" r="24" fill="none" stroke="#A9703F" stroke-width="10"/>
+  <path d="M749 140 L749 180" stroke="#241F16" stroke-width="8"/>
+  <path d="M60 630 L60 560 L220 500 L380 560 L540 500 L700 560 L860 500 L1020 560 L1180 500 L1180 630 Z" fill="#2E2618"/>
+  <rect x="300" y="520" width="14" height="10" fill="#D9C49A"/><rect x="420" y="520" width="14" height="10" fill="#D9C49A"/><rect x="620" y="520" width="14" height="10" fill="#D9C49A"/><rect x="900" y="520" width="14" height="10" fill="#D9C49A"/>
+  <rect x="360" y="550" width="12" height="8" fill="#D9C49A" opacity="0.8"/><rect x="480" y="550" width="12" height="8" fill="#D9C49A" opacity="0.8"/>
 </svg>

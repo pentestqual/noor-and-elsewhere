@@ -11,6 +11,9 @@
       <span class="hero-line outline"><span>{{ .Site.Params.heroLine2 }}</span></span>
     </h1>
     <p class="hero-sub">{{ .Site.Params.heroSub }}</p>
+    <div class="topics">
+      {{ range .Site.Params.topics }}<span class="topic">{{ . }}</span>{{ end }}
+    </div>
     <div class="hero-actions">
       <a class="btn btn-accent" href="{{ partial "path.html" "/stories/" }}">Read the stories</a>
       <button class="btn btn-ghost" type="button" data-composer="story">＋ Add your own</button>

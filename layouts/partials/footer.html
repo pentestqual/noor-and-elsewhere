@@ -1,8 +1,11 @@
 <footer class="site-footer">
   <div class="footer-inner container">
     <div class="footer-col">
-      <span class="footer-wordmark">The Wandering Journal</span>
-      <p class="footer-note">Stories from the road, guides for the next one.</p>
+      <span class="footer-wordmark">{{ .Site.Title }}</span>
+      <div class="topics topics-sm">
+        {{ range .Site.Params.topics }}<span class="topic">{{ . }}</span>{{ end }}
+      </div>
+      <p class="footer-note">An independent editorial journal.</p>
     </div>
     <nav class="footer-nav" aria-label="Footer">
       <a href="{{ partial "path.html" "/stories/" }}">Stories</a>

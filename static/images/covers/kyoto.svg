@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
   <defs>
     <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F6D9C8"/>
-      <stop offset="1" stop-color="#E8A08A"/>
+      <stop offset="0" stop-color="#E8D5BC"/>
+      <stop offset="1" stop-color="#CDAE8A"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#s)"/>
-  <circle cx="600" cy="300" r="130" fill="#FF5C35"/>
-  <path d="M0 630 L0 430 L180 360 L340 450 L520 340 L720 460 L900 380 L1200 440 L1200 630 Z" fill="#C98A6E"/>
-  <path d="M0 630 L0 510 L200 450 L420 530 L640 460 L880 540 L1200 500 L1200 630 Z" fill="#A06A52"/>
-  <path d="M0 630 L0 570 L300 520 L600 570 L900 520 L1200 570 L1200 630 Z" fill="#1B2433"/>
-  <path d="M520 240 Q600 210 680 240 L680 224 Q600 194 520 224 Z" fill="#1B2433"/>
-  <rect x="500" y="258" width="200" height="18" fill="#1B2433"/>
-  <rect x="556" y="276" width="14" height="250" fill="#1B2433"/>
-  <rect x="630" y="276" width="14" height="250" fill="#1B2433"/>
+  <circle cx="600" cy="300" r="130" fill="#C08A5A"/>
+  <path d="M0 630 L0 430 L180 360 L340 450 L520 340 L720 460 L900 380 L1200 440 L1200 630 Z" fill="#B5A087"/>
+  <path d="M0 630 L0 510 L200 450 L420 530 L640 460 L880 540 L1200 500 L1200 630 Z" fill="#8F7C63"/>
+  <path d="M0 630 L0 570 L300 520 L600 570 L900 520 L1200 570 L1200 630 Z" fill="#2E2618"/>
+  <path d="M520 240 Q600 210 680 240 L680 224 Q600 194 520 224 Z" fill="#2E2618"/>
+  <rect x="500" y="258" width="200" height="18" fill="#2E2618"/>
+  <rect x="556" y="276" width="14" height="250" fill="#2E2618"/>
+  <rect x="630" y="276" width="14" height="250" fill="#2E2618"/>
 </svg>

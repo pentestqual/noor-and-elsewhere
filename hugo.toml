@@ -1,6 +1,6 @@
 baseURL = "https://pentestqual.github.io/wandering-journal/"
 locale = "en-us"
-title = "The Wandering Journal"
+title = "Noor & Elsewhere"
 enableRobotsTXT = true
 summaryLength = 25
 paginate = 10
@@ -10,11 +10,12 @@ paginate = 10
   tag = "tags"
 
 [params]
-  author = "The Wandering Journal"
-  description = "Stories from the road and honest destination guides — a travel journal that keeps growing."
-  heroLine1 = "Wander far."
-  heroLine2 = "Write it down."
-  heroSub = "Stories from the road and honest destination guides — kept in one journal that grows with every trip."
+  author = "Noor"
+  description = "An independent editorial journal — the world, through a different lens."
+  heroLine1 = "The world,"
+  heroLine2 = "through a different lens."
+  heroSub = "An independent editorial journal."
+  topics = ["Travel", "Hotels", "Culture", "Places"]
   introHeading = "Introduction"
   destinationsIntro = "Every entry tagged with a place lands on its own page. Over time this becomes a map of everywhere the journal has wandered."
 

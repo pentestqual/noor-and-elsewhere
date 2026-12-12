@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
-  <circle cx="200" cy="200" r="200" fill="#FFC53D"/>
-  <circle cx="200" cy="200" r="200" fill="none" stroke="#FF5C35" stroke-width="10" stroke-dasharray="6 22"/>
-  <circle cx="200" cy="200" r="150" fill="none" stroke="#F6F3EB" stroke-width="5" stroke-dasharray="3 14"/>
-  <circle cx="200" cy="200" r="110" fill="none" stroke="#1B2433" stroke-width="6"/>
-  <path d="M200 80 L250 200 L200 320 L150 200 Z" fill="#FF5C35"/>
-  <circle cx="200" cy="200" r="10" fill="#1B2433"/>
-  <path d="M200 68 L206 194 L194 194 Z" fill="#1B2433"/>
+  <circle cx="200" cy="200" r="200" fill="#E5D9BE"/>
+  <circle cx="200" cy="200" r="200" fill="none" stroke="#A9703F" stroke-width="10" stroke-dasharray="6 22"/>
+  <circle cx="200" cy="200" r="150" fill="none" stroke="#F5EFE0" stroke-width="5" stroke-dasharray="3 14"/>
+  <circle cx="200" cy="200" r="110" fill="none" stroke="#2D2518" stroke-width="6"/>
+  <path d="M200 80 L250 200 L200 320 L150 200 Z" fill="#A9703F"/>
+  <circle cx="200" cy="200" r="10" fill="#2D2518"/>
+  <path d="M200 68 L206 194 L194 194 Z" fill="#2D2518"/>
 </svg>

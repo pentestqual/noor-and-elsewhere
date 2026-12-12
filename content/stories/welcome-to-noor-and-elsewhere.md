@@ -1,5 +1,5 @@
 ---
-title: "Welcome to the Wandering Journal"
+title: "Welcome to Noor & Elsewhere"
 date: 2026-12-12
 description: "Why this journal exists, what lives inside it, and how it keeps growing."
 cover: /images/covers/welcome.svg
