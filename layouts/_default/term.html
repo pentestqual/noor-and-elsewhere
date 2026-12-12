@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="container narrow">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    <p class="page-sub">{{ len .Pages }} {{ if eq (len .Pages) 1 }}entry{{ else }}entries{{ end }} from {{ .Title }}</p>
+    {{ with .Content }}<div class="term-desc prose">{{ . }}</div>{{ end }}
+  </header>
+  <div class="entry-list">
+    {{ range .Pages.ByDate.Reverse }}{{ partial "post-row.html" . }}{{ end }}
+  </div>
+</div>
+{{ end }}

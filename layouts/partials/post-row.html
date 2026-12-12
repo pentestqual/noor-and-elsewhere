@@ -1,0 +1,15 @@
+{{ $cover := .Params.cover | default "/images/covers/default.svg" }}
+<article class="entry-row">
+  <a class="entry-row-cover" href="{{ .RelPermalink }}" aria-hidden="true" tabindex="-1">
+    <img src="{{ partial "path.html" $cover }}" alt="" loading="lazy" width="320" height="168">
+  </a>
+  <div class="entry-row-body">
+    <h3 class="entry-row-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p class="entry-meta">
+      <span class="entry-date">{{ .Date | time.Format "January 2, 2006" }}</span>
+      {{ if eq .Section "posts" }}<span class="entry-time">{{ .ReadingTime }} min read</span>{{ end }}
+    </p>
+    <p class="entry-row-summary">{{ with .Description }}{{ . }}{{ else }}{{ .Summary }}{{ end }}</p>
+    {{ partial "destination-chips.html" . }}
+  </div>
+</article>

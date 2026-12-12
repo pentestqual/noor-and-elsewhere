@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="container narrow">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="page-sub">{{ . }}</p>{{ end }}
+  </header>
+  <div class="entry-list">
+    {{ range .Paginator.Pages }}{{ partial "post-row.html" . }}{{ end }}
+  </div>
+  {{ partial "pagination.html" . }}
+</div>
+{{ end }}

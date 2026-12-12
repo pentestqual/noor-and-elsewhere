@@ -1,0 +1,5 @@
+{{ $src := .Get 0 }}{{ $alt := .Get 1 | default "" }}{{ $cap := .Get 2 | default "" }}
+<figure>
+  <img src="{{ partial "path.html" $src }}" alt="{{ $alt }}" loading="lazy">
+  {{ with $cap }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

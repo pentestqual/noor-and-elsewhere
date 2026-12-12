@@ -1,0 +1,11 @@
+<footer class="site-footer">
+  {{ partial "sadu.html" . }}
+  <div class="footer-inner">
+    <span class="footer-left">© {{ now.Year }} {{ .Site.Title }}</span>
+    <span class="footer-arabic" lang="ar">رحّالة</span>
+    <span class="footer-right">
+      <a href="{{ partial "path.html" "/posts/" }}">Stories</a>
+      {{ with site.Home.OutputFormats.Get "rss" }}<a href="{{ .Permalink }}">RSS</a>{{ end }}
+    </span>
+  </div>
+</footer>

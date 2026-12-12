@@ -1,0 +1,5 @@
+{{ with .Params.destinations }}
+<div class="chips">
+  {{ range . }}<a class="chip" href="{{ partial "path.html" (printf "/destinations/%s/" (. | anchorize)) }}">{{ . }}</a>{{ end }}
+</div>
+{{ end }}

@@ -1,0 +1,3 @@
+{{- $p := . -}}
+{{- if strings.HasPrefix $p "/" }}{{ $p = strings.TrimPrefix "/" $p }}{{ end -}}
+{{- $p | urls.RelURL -}}

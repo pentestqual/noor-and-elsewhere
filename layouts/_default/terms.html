@@ -1,0 +1,18 @@
+{{ define "main" }}
+<div class="container narrow">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    {{ if eq .Data.Singular "destination" }}
+      {{ with .Site.Params.destinationsIntro }}<p class="page-sub">{{ . }}</p>{{ end }}
+    {{ end }}
+  </header>
+  <div class="term-list">
+    {{ range .Data.Terms.Alphabetical }}
+    <a class="term-row" href="{{ .Page.RelPermalink }}">
+      <span class="term-name">{{ .Page.Title }}</span>
+      <span class="term-count">{{ .Count }} {{ if eq .Count 1 }}story{{ else }}stories{{ end }}</span>
+    </a>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

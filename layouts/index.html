@@ -1,0 +1,51 @@
+{{ define "main" }}
+<div class="container">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>{{ .Site.Params.heroTitle }}</h1>
+      <p class="hero-sub">{{ .Site.Params.heroSub }}</p>
+    </div>
+    <span class="hero-arabic" lang="ar" aria-hidden="true">رحّالة</span>
+  </section>
+
+  {{ $entries := where .Site.RegularPages "Section" "posts" }}
+  {{ $featured := index $entries.ByDate.Reverse 0 }}
+  {{ with $featured }}
+  <section class="home-section">
+    <h2 class="section-heading">Latest entry</h2>
+    <a class="featured" href="{{ .RelPermalink }}">
+      <img class="featured-cover" src="{{ partial "path.html" ( .Params.cover | default "/images/covers/default.svg" ) }}" alt="" width="1200" height="630">
+      <span class="featured-body">
+        <span class="featured-title">{{ .Title }}</span>
+        <span class="entry-meta"><span class="entry-date">{{ .Date | time.Format "January 2, 2006" }}</span><span class="entry-time">{{ .ReadingTime }} min read</span></span>
+        <span class="featured-summary">{{ with .Description }}{{ . }}{{ else }}{{ .Summary }}{{ end }}</span>
+        <span class="continue">Continue reading</span>
+      </span>
+    </a>
+  </section>
+  {{ end }}
+
+  {{ $rest := after 1 $entries.ByDate.Reverse }}
+  {{ with $rest }}
+  <section class="home-section">
+    <h2 class="section-heading">More entries</h2>
+    <div class="entry-list">
+      {{ range first 5 . }}{{ partial "post-row.html" . }}{{ end }}
+    </div>
+    <p class="see-all"><a href="{{ partial "path.html" "/posts/" }}">See all stories</a></p>
+  </section>
+  {{ end }}
+
+  {{ $dests := .Site.Taxonomies.destinations }}
+  {{ if $dests }}
+  <section class="home-section">
+    <h2 class="section-heading">Browse by destination</h2>
+    <div class="dest-chips">
+      {{ range first 8 $dests.ByCount }}
+      <a class="dest-chip" href="{{ .Page.RelPermalink }}"><span class="dest-name">{{ .Page.Title }}</span><span class="dest-count">{{ .Count }} {{ if eq .Count 1 }}story{{ else }}stories{{ end }}</span></a>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+</div>
+{{ end }}

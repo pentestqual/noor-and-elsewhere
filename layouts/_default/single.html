@@ -1,0 +1,31 @@
+{{ define "main" }}
+<article class="container narrow">
+  <header class="post-head">
+    <h1>{{ .Title }}</h1>
+    {{ if eq .Section "posts" }}
+    <p class="entry-meta">
+      <span class="entry-date">{{ .Date | time.Format "January 2, 2006" }}</span>
+      <span class="entry-time">{{ .ReadingTime }} min read</span>
+    </p>
+    {{ end }}
+    {{ partial "destination-chips.html" . }}
+    {{ with .Params.cover }}
+    <figure class="post-cover"><img src="{{ partial "path.html" . }}" alt="{{ $.Title }}" width="1200" height="630"></figure>
+    {{ end }}
+  </header>
+  <div class="prose{{ if eq .Section "posts" }} post-prose{{ end }}">
+    {{ with .Params.photo }}
+    <figure class="profile-photo"><img src="{{ partial "path.html" . }}" alt="Profile photo" width="150" height="150"></figure>
+    {{ end }}
+    {{ .Content }}
+  </div>
+  <footer class="post-foot">
+    {{ if eq .Section "posts" }}
+    <nav class="adjacent" aria-label="Adjacent entries">
+      {{ with .NextInSection }}<a class="adjacent-link" href="{{ .RelPermalink }}"><span class="adjacent-label">Newer entry:</span>{{ .Title }}</a>{{ end }}
+      {{ with .PrevInSection }}<a class="adjacent-link" href="{{ .RelPermalink }}"><span class="adjacent-label">Older entry:</span>{{ .Title }}</a>{{ end }}
+    </nav>
+    {{ end }}
+  </footer>
+</article>
+{{ end }}
