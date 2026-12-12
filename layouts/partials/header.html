@@ -1,11 +1,11 @@
 <header class="site-header">
-  <div class="header-inner">
-    <a class="wordmark" href="{{ site.Home.RelPermalink }}">{{ .Site.Title }}</a>
+  <div class="header-inner container">
+    <a class="wordmark" href="{{ site.Home.RelPermalink }}">The Wandering Journal</a>
     <nav class="site-nav" aria-label="Main">
       {{ range .Site.Menus.main }}
       <a href="{{ .URL | urls.RelURL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
       {{ end }}
     </nav>
+    <button class="btn btn-accent btn-small" data-composer="story" type="button"><span class="btn-plus">＋</span> New entry</button>
   </div>
-  {{ partial "sadu.html" . }}
 </header>

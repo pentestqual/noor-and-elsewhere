@@ -11,21 +11,23 @@ paginate = 10
 
 [params]
   author = "The Wandering Journal"
-  description = "A personal travel journal — stories from the road and honest notes on where to go next."
-  heroTitle = "Places worth remembering, notes worth keeping."
-  heroSub = "Stories and honest destination guides, kept the way a journal keeps things. New entries whenever the road offers something worth saving."
+  description = "Stories from the road and honest destination guides — a travel journal that keeps growing."
+  heroLine1 = "Wander far."
+  heroLine2 = "Write it down."
+  heroSub = "Stories from the road and honest destination guides — kept in one journal that grows with every trip."
+  introHeading = "Introduction"
   destinationsIntro = "Every entry tagged with a place lands on its own page. Over time this becomes a map of everywhere the journal has wandered."
 
 [menu]
   [[menu.main]]
-    name = "Home"
-    url = "/"
+    name = "Stories"
+    url = "/stories/"
     weight = 1
+  [[menu.main]]
+    name = "Guides"
+    url = "/guides/"
+    weight = 2
   [[menu.main]]
     name = "Destinations"
     url = "/destinations/"
-    weight = 2
-  [[menu.main]]
-    name = "About"
-    url = "/about/"
     weight = 3

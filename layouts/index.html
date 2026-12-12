@@ -1,51 +1,118 @@
 {{ define "main" }}
-<div class="container">
-  <section class="hero">
-    <div class="hero-text">
-      <h1>{{ .Site.Params.heroTitle }}</h1>
-      <p class="hero-sub">{{ .Site.Params.heroSub }}</p>
-    </div>
-    <span class="hero-arabic" lang="ar" aria-hidden="true">رحّالة</span>
-  </section>
+{{ $stories := where .Site.RegularPages "Section" "stories" }}
+{{ $guides := where .Site.RegularPages "Section" "guides" }}
+{{ $all := where .Site.RegularPages "Section" "in" (slice "stories" "guides") }}
+{{ $all = $all.ByDate.Reverse }}
 
-  {{ $entries := where .Site.RegularPages "Section" "posts" }}
-  {{ $featured := index $entries.ByDate.Reverse 0 }}
-  {{ with $featured }}
-  <section class="home-section">
-    <h2 class="section-heading">Latest entry</h2>
+<section class="hero container">
+  <div class="hero-copy">
+    <h1 class="hero-title">
+      <span class="hero-line"><span>{{ .Site.Params.heroLine1 }}</span></span>
+      <span class="hero-line outline"><span>{{ .Site.Params.heroLine2 }}</span></span>
+    </h1>
+    <p class="hero-sub">{{ .Site.Params.heroSub }}</p>
+    <div class="hero-actions">
+      <a class="btn btn-accent" href="{{ partial "path.html" "/stories/" }}">Read the stories</a>
+      <button class="btn btn-ghost" type="button" data-composer="story">＋ Add your own</button>
+    </div>
+  </div>
+  <div class="collage" aria-hidden="true">
+    {{ range first 3 $all }}
+    <span class="collage-card"><img src="{{ partial "path.html" ( .Params.cover | default "/images/covers/default.svg" ) }}" alt="" loading="lazy"></span>
+    {{ end }}
+    <span class="sticker"><span class="sticker-dot"></span> est. 2026</span>
+  </div>
+</section>
+
+{{ with .Site.GetPage "/introduction" }}
+<section class="section">
+  <div class="container" data-reveal>
+    <h2 class="section-heading">{{ .Site.Params.introHeading }}</h2>
+    <div class="intro" style="margin-top:1.9rem">
+      {{ with .Params.photo }}
+      <img class="intro-photo" src="{{ partial "path.html" . }}" alt="Portrait of the author" width="200" height="200">
+      {{ end }}
+      <div class="intro-body">{{ .Content }}</div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{ $featured := index $all 0 }}
+{{ with $featured }}
+<section class="section">
+  <div class="container" data-reveal>
+    <div class="section-head-row">
+      <h2 class="section-heading">Latest entry</h2>
+      <a class="see-all" href="{{ partial "path.html" "/stories/" }}">See all</a>
+    </div>
     <a class="featured" href="{{ .RelPermalink }}">
       <img class="featured-cover" src="{{ partial "path.html" ( .Params.cover | default "/images/covers/default.svg" ) }}" alt="" width="1200" height="630">
       <span class="featured-body">
+        {{ if eq .Section "guides" }}<span class="badge badge-guide">Guide</span>{{ else }}<span class="badge badge-story">Story</span>{{ end }}
         <span class="featured-title">{{ .Title }}</span>
-        <span class="entry-meta"><span class="entry-date">{{ .Date | time.Format "January 2, 2006" }}</span><span class="entry-time">{{ .ReadingTime }} min read</span></span>
+        <span class="entry-meta"><span>{{ .Date | time.Format "January 2, 2006" }}</span><span>{{ .ReadingTime }} min read</span></span>
         <span class="featured-summary">{{ with .Description }}{{ . }}{{ else }}{{ .Summary }}{{ end }}</span>
-        <span class="continue">Continue reading</span>
+        <span class="btn btn-ghost btn-small">Read entry</span>
       </span>
     </a>
-  </section>
-  {{ end }}
+  </div>
+</section>
+{{ end }}
 
-  {{ $rest := after 1 $entries.ByDate.Reverse }}
-  {{ with $rest }}
-  <section class="home-section">
-    <h2 class="section-heading">More entries</h2>
-    <div class="entry-list">
-      {{ range first 5 . }}{{ partial "post-row.html" . }}{{ end }}
+<section class="section">
+  <div class="container" data-reveal>
+    <div class="section-head-row">
+      <h2 class="section-heading">Stories from the road</h2>
+      <button class="btn btn-ghost btn-small" type="button" data-composer="story"><span class="btn-plus">＋</span> Add a story</button>
     </div>
-    <p class="see-all"><a href="{{ partial "path.html" "/posts/" }}">See all stories</a></p>
-  </section>
-  {{ end }}
+    <div class="entry-list stagger">
+      {{ range first 4 $stories.ByDate.Reverse }}{{ partial "post-row.html" . }}{{ end }}
+    </div>
+  </div>
+</section>
 
-  {{ $dests := .Site.Taxonomies.destinations }}
-  {{ if $dests }}
-  <section class="home-section">
-    <h2 class="section-heading">Browse by destination</h2>
-    <div class="dest-chips">
+{{ with $guides }}
+<section class="section">
+  <div class="container" data-reveal>
+    <div class="section-head-row">
+      <h2 class="section-heading">Destination guides</h2>
+      <button class="btn btn-ghost btn-small" type="button" data-composer="guide"><span class="btn-plus">＋</span> Add a guide</button>
+    </div>
+    <div class="rail" data-rail>
+      <div class="rail-btns"><button class="rail-btn prev" type="button" data-dir="prev" aria-label="Scroll back">‹</button><button class="rail-btn next" type="button" data-dir="next" aria-label="Scroll forward">›</button></div>
+      <div class="rail-track stagger">
+        {{ range .ByDate.Reverse }}
+        <a class="guide-card" href="{{ .RelPermalink }}">
+          <span class="guide-card-cover"><img src="{{ partial "path.html" ( .Params.cover | default "/images/covers/default.svg" ) }}" alt="" loading="lazy"></span>
+          <span class="guide-card-body">
+            <span class="badge badge-guide">Guide</span>
+            <span class="guide-card-title">{{ .Title }}</span>
+            <span class="guide-card-summary">{{ with .Description }}{{ . }}{{ else }}{{ .Summary }}{{ end }}</span>
+            <span class="entry-meta"><span>{{ .Date | time.Format "Jan 2, 2006" }}</span><span>{{ .ReadingTime }} min read</span></span>
+          </span>
+        </a>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}
+
+{{ $dests := .Site.Taxonomies.destinations }}
+{{ if $dests }}
+<section class="section">
+  <div class="container" data-reveal>
+    <div class="section-head-row">
+      <h2 class="section-heading">Browse by destination</h2>
+      <a class="see-all" href="{{ partial "path.html" "/destinations/" }}">All destinations</a>
+    </div>
+    <div class="dest-chips stagger">
       {{ range first 8 $dests.ByCount }}
-      <a class="dest-chip" href="{{ .Page.RelPermalink }}"><span class="dest-name">{{ .Page.Title }}</span><span class="dest-count">{{ .Count }} {{ if eq .Count 1 }}story{{ else }}stories{{ end }}</span></a>
+      <a class="dest-chip" href="{{ .Page.RelPermalink }}"><span class="dest-name">{{ .Page.Title }}</span><span class="dest-count">{{ .Count }} {{ if eq .Count 1 }}entry{{ else }}entries{{ end }}</span></a>
       {{ end }}
     </div>
-  </section>
-  {{ end }}
-</div>
+  </div>
+</section>
+{{ end }}
 {{ end }}

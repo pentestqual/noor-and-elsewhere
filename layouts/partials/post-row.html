@@ -4,10 +4,11 @@
     <img src="{{ partial "path.html" $cover }}" alt="" loading="lazy" width="320" height="168">
   </a>
   <div class="entry-row-body">
+    {{ if eq .Section "guides" }}<span class="badge badge-guide">Guide</span>{{ else }}<span class="badge badge-story">Story</span>{{ end }}
     <h3 class="entry-row-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
     <p class="entry-meta">
-      <span class="entry-date">{{ .Date | time.Format "January 2, 2006" }}</span>
-      {{ if eq .Section "posts" }}<span class="entry-time">{{ .ReadingTime }} min read</span>{{ end }}
+      <span>{{ .Date | time.Format "January 2, 2006" }}</span>
+      <span>{{ .ReadingTime }} min read</span>
     </p>
     <p class="entry-row-summary">{{ with .Description }}{{ . }}{{ else }}{{ .Summary }}{{ end }}</p>
     {{ partial "destination-chips.html" . }}

@@ -1,11 +1,15 @@
 <footer class="site-footer">
-  {{ partial "sadu.html" . }}
-  <div class="footer-inner">
-    <span class="footer-left">© {{ now.Year }} {{ .Site.Title }}</span>
-    <span class="footer-arabic" lang="ar">رحّالة</span>
-    <span class="footer-right">
-      <a href="{{ partial "path.html" "/posts/" }}">Stories</a>
+  <div class="footer-inner container">
+    <div class="footer-col">
+      <span class="footer-wordmark">The Wandering Journal</span>
+      <p class="footer-note">Stories from the road, guides for the next one.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="{{ partial "path.html" "/stories/" }}">Stories</a>
+      <a href="{{ partial "path.html" "/guides/" }}">Guides</a>
+      <a href="{{ partial "path.html" "/destinations/" }}">Destinations</a>
       {{ with site.Home.OutputFormats.Get "rss" }}<a href="{{ .Permalink }}">RSS</a>{{ end }}
-    </span>
+    </nav>
+    <span class="footer-year">© {{ now.Year }}</span>
   </div>
 </footer>

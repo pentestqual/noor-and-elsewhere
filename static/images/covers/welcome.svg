@@ -1,7 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#FCF8EE"/>
-  <path d="M0 315 L300 255 L600 315 L900 255 L1200 315 L1200 630 L0 630 Z" fill="#E7DCC8"/>
-  <path d="M0 315 L300 255 L600 315 L900 255 L1200 315 L1200 330 L900 270 L600 330 L300 270 L0 330 Z" fill="#A22E22" opacity="0.55"/>
-  <circle cx="980" cy="140" r="52" fill="#A22E22"/>
-  <circle cx="980" cy="140" r="52" fill="none" stroke="#FCF8EE" stroke-width="10" stroke-dasharray="14 10"/>
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF8E6"/>
+      <stop offset="1" stop-color="#F6E7C6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#s)"/>
+  <path d="M600 40 L625 300 L885 325 L625 350 L600 610 L575 350 L315 325 L575 300 Z" fill="#FFC53D" opacity="0.45"/>
+  <path d="M600 95 L618 300 L828 318 L618 336 L600 545 L582 336 L372 318 L582 300 Z" fill="#FFC53D"/>
+  <path d="M140 500 Q420 560 700 360 T1080 190" fill="none" stroke="#0E7C7B" stroke-width="7" stroke-dasharray="2 22" stroke-linecap="round"/>
+  <path d="M1010 190 L1120 120 L1085 215 L1120 235 L1040 215 Z" fill="#FF5C35"/>
+  <path d="M1120 120 L1085 215 L1040 215 Z" fill="#E64A26"/>
+  <path d="M240 180 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6 Z" fill="#FF5C35" opacity="0.8"/>
+  <path d="M930 460 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5 Z" fill="#0E7C7B" opacity="0.6"/>
 </svg>

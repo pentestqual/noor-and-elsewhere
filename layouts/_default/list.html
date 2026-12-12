@@ -1,10 +1,11 @@
 {{ define "main" }}
 <div class="container narrow">
-  <header class="page-head">
+  <header class="page-head" data-reveal>
     <h1>{{ .Title }}</h1>
     {{ with .Description }}<p class="page-sub">{{ . }}</p>{{ end }}
+    <button class="btn btn-ghost btn-small" type="button" data-composer="{{ if eq .Section "guides" }}guide{{ else }}story{{ end }}"><span class="btn-plus">＋</span> Add {{ if eq .Section "guides" }}a guide{{ else }}a story{{ end }}</button>
   </header>
-  <div class="entry-list">
+  <div class="entry-list stagger" data-reveal>
     {{ range .Paginator.Pages }}{{ partial "post-row.html" . }}{{ end }}
   </div>
   {{ partial "pagination.html" . }}

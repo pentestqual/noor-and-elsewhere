@@ -1,11 +1,12 @@
 {{ define "main" }}
 <article class="container narrow">
-  <header class="post-head">
+  <header class="post-head" data-reveal>
     <h1>{{ .Title }}</h1>
-    {{ if eq .Section "posts" }}
+    {{ if or (eq .Section "stories") (eq .Section "guides") }}
+    <span>{{ if eq .Section "guides" }}<span class="badge badge-guide">Guide</span>{{ else }}<span class="badge badge-story">Story</span>{{ end }}</span>
     <p class="entry-meta">
-      <span class="entry-date">{{ .Date | time.Format "January 2, 2006" }}</span>
-      <span class="entry-time">{{ .ReadingTime }} min read</span>
+      <span>{{ .Date | time.Format "January 2, 2006" }}</span>
+      <span>{{ .ReadingTime }} min read</span>
     </p>
     {{ end }}
     {{ partial "destination-chips.html" . }}
@@ -13,17 +14,12 @@
     <figure class="post-cover"><img src="{{ partial "path.html" . }}" alt="{{ $.Title }}" width="1200" height="630"></figure>
     {{ end }}
   </header>
-  <div class="prose{{ if eq .Section "posts" }} post-prose{{ end }}">
-    {{ with .Params.photo }}
-    <figure class="profile-photo"><img src="{{ partial "path.html" . }}" alt="Profile photo" width="150" height="150"></figure>
-    {{ end }}
-    {{ .Content }}
-  </div>
-  <footer class="post-foot">
-    {{ if eq .Section "posts" }}
+  <div class="prose" data-reveal>{{ .Content }}</div>
+  <footer class="post-foot" data-reveal>
+    {{ if or (eq .Section "stories") (eq .Section "guides") }}
     <nav class="adjacent" aria-label="Adjacent entries">
-      {{ with .NextInSection }}<a class="adjacent-link" href="{{ .RelPermalink }}"><span class="adjacent-label">Newer entry:</span>{{ .Title }}</a>{{ end }}
-      {{ with .PrevInSection }}<a class="adjacent-link" href="{{ .RelPermalink }}"><span class="adjacent-label">Older entry:</span>{{ .Title }}</a>{{ end }}
+      {{ with .NextInSection }}<a class="adjacent-link" href="{{ .RelPermalink }}"><span class="adjacent-label">Newer:</span>{{ .Title }}</a>{{ end }}
+      {{ with .PrevInSection }}<a class="adjacent-link" href="{{ .RelPermalink }}"><span class="adjacent-label">Older:</span>{{ .Title }}</a>{{ end }}
     </nav>
     {{ end }}
   </footer>
