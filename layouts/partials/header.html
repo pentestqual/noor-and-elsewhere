@@ -1,6 +1,9 @@
-<header class="site-header">
-  <div class="header-inner container">
+<header class="masthead">
+  <div class="masthead-top container">
     <a class="wordmark" href="{{ site.Home.RelPermalink }}">{{ .Site.Title }}</a>
+    <p class="masthead-tagline">{{ .Site.Params.description }}</p>
+  </div>
+  <div class="masthead-nav container">
     <nav class="site-nav" aria-label="Main">
       {{ range .Site.Menus.main }}
       <a href="{{ .URL | urls.RelURL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>

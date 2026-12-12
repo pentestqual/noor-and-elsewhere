@@ -25,9 +25,11 @@ Nine to ten, minimum, if you want to enjoy it. Seven is possible but turns every
 
 The plane wreck. It's a forty-minute walk each way across flat black sand to look at a rusted fuselage with two hundred other people. The Blue Lagoon is fine if you want to say you went; the local pools are better and cost almost nothing.
 
-## One honest warning
+{{< note "Travel tip" >}}
 
 The weather will not care about your plan. Check the forecast app every morning, expect all four seasons by lunch, and never park on the grass to photograph sheep. Budget one flexible day, and use it.
+
+{{< /note >}}
 
 {{< img "/images/covers/iceland.svg" "Aurora over the Ring Road" "Art by the journal — your photos go here." >}}
 

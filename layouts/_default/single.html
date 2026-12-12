@@ -6,12 +6,12 @@
     <span>{{ if eq .Section "guides" }}<span class="badge badge-guide">Guide</span>{{ else }}<span class="badge badge-story">Story</span>{{ end }}</span>
     <p class="entry-meta">
       <span>{{ .Date | time.Format "January 2, 2006" }}</span>
-      <span>{{ .ReadingTime }} min read</span>
+      <span class="entry-time">{{ .ReadingTime }} min read</span>
     </p>
     {{ end }}
     {{ partial "destination-chips.html" . }}
     {{ with .Params.cover }}
-    <figure class="post-cover"><img src="{{ partial "path.html" . }}" alt="{{ $.Title }}" width="1200" height="630"></figure>
+    <figure class="post-frame"><img src="{{ partial "path.html" . }}" alt="{{ $.Title }}" width="1200" height="630"></figure>
     {{ end }}
   </header>
   <div class="prose" data-reveal>{{ .Content }}</div>

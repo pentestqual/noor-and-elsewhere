@@ -1,0 +1,4 @@
+<aside class="callout">
+  {{ with .Get 0 }}<span class="callout-label">{{ . }}</span>{{ end }}
+  <div class="callout-body">{{ .Inner | markdownify }}</div>
+</aside>

@@ -26,8 +26,12 @@ Back in the city by early afternoon, go to Coyoacán — the Frida Kahlo house i
 
 ## The rules
 
+{{< note "Travel tips" >}}
+
 - Eat at the mercado. Always eat at the mercado.
 - The metro is safe, cheap and faster than traffic. The pink line is for you.
 - Drink the agua fresca, skip the tap water, and say "buenas" to the person at the counter before you order — it matters.
+
+{{< /note >}}
 
 Mexico City rewards people who show up hungry, curious, and willing to walk.

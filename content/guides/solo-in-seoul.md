@@ -26,6 +26,8 @@ The trick in Seoul is to eat what the city is proud of, and it is proud of every
 
 **Day one:** Gyeongbokgung Palace in a rented hanbok (free entry in one), then wander Bukchon's lanes, then Insadong for tea. **Day two:** the DMZ tour or the Leeum museum, then Hongdae's street performances after dark. **Day three:** Ihwa Mural Village in the morning light, then Namsan Tower at sunset — the city from above, turning itself on.
 
-## Why Seoul works solo
+{{< note "Field notes" >}}
 
-Because nothing is designed for couples. The tables are small, the portions are single, the karaoke booths are coin-operated and private, and at midnight in a convenience store you will see other solo travelers eating ramyeon at the counter — and you'll nod at each other like old friends.
+Nothing in Seoul is designed for couples. The tables are small, the portions are single, the karaoke booths are coin-operated and private, and at midnight in a convenience store you will see other solo travelers eating ramyeon at the counter — and you'll nod at each other like old friends.
+
+{{< /note >}}

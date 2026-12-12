@@ -8,9 +8,9 @@
   <rect width="1200" height="630" fill="url(#s)"/>
   <path d="M600 40 L625 300 L885 325 L625 350 L600 610 L575 350 L315 325 L575 300 Z" fill="#D9C9A3" opacity="0.5"/>
   <path d="M600 95 L618 300 L828 318 L618 336 L600 545 L582 336 L372 318 L582 300 Z" fill="#CDBB90"/>
-  <path d="M140 500 Q420 560 700 360 T1080 190" fill="none" stroke="#8F8169" stroke-width="7" stroke-dasharray="2 22" stroke-linecap="round"/>
-  <path d="M1010 190 L1120 120 L1085 215 L1120 235 L1040 215 Z" fill="#A9703F"/>
-  <path d="M1120 120 L1085 215 L1040 215 Z" fill="#8A5A2C"/>
-  <path d="M240 180 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6 Z" fill="#A9703F" opacity="0.8"/>
-  <path d="M930 460 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5 Z" fill="#8F8169" opacity="0.6"/>
+  <path d="M140 500 Q420 560 700 360 T1080 190" fill="none" stroke="#7C8A7A" stroke-width="7" stroke-dasharray="2 22" stroke-linecap="round"/>
+  <path d="M1010 190 L1120 120 L1085 215 L1120 235 L1040 215 Z" fill="#D8A48F"/>
+  <path d="M1120 120 L1085 215 L1040 215 Z" fill="#B8785C"/>
+  <path d="M240 180 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6 Z" fill="#D8A48F" opacity="0.8"/>
+  <path d="M930 460 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5 Z" fill="#7C8A7A" opacity="0.6"/>
 </svg>

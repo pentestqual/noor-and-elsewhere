@@ -6,7 +6,7 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#s)"/>
-  <circle cx="600" cy="300" r="130" fill="#C08A5A"/>
+  <circle cx="600" cy="300" r="130" fill="#D8A48F"/>
   <path d="M0 630 L0 430 L180 360 L340 450 L520 340 L720 460 L900 380 L1200 440 L1200 630 Z" fill="#B5A087"/>
   <path d="M0 630 L0 510 L200 450 L420 530 L640 460 L880 540 L1200 500 L1200 630 Z" fill="#8F7C63"/>
   <path d="M0 630 L0 570 L300 520 L600 570 L900 520 L1200 570 L1200 630 Z" fill="#2E2618"/>

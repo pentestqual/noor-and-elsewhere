@@ -10,7 +10,7 @@
   <path d="M1020 90 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 Z" fill="#E7DCC4" opacity="0.8"/>
   <path d="M0 160 Q300 60 620 170 T1200 120" fill="none" stroke="#A99A7E" stroke-width="30" opacity="0.4" stroke-linecap="round"/>
   <path d="M80 220 Q380 140 700 240 T1200 190" fill="none" stroke="#A99A7E" stroke-width="14" opacity="0.6" stroke-linecap="round"/>
-  <path d="M0 130 Q350 40 700 150 T1200 90" fill="none" stroke="#B98A5E" stroke-width="10" opacity="0.5" stroke-linecap="round"/>
+  <path d="M0 130 Q350 40 700 150 T1200 90" fill="none" stroke="#D8A48F" stroke-width="10" opacity="0.5" stroke-linecap="round"/>
   <rect y="500" width="1200" height="130" fill="#201C14"/>
   <path d="M80 500 L80 380 L150 380 L190 420 L190 500 Z" fill="#B5AC97"/>
   <path d="M150 500 L150 330 L200 330 L240 380 L240 500 Z" fill="#D8CFBC"/>

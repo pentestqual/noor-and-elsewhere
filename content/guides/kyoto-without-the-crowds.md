@@ -26,6 +26,10 @@ Here is the system that gave me the Kyoto everyone is looking for.
 - Skip the bus in favor of walking; the distances are shorter than they look and the lanes between are the point.
 - Book one proper meal — one — and let the other two find you.
 
-> Kyoto rewards the early riser and politely ignores everyone else.
+{{< note "Field notes" >}}
+
+Kyoto rewards the early riser and politely ignores everyone else.
+
+{{< /note >}}
 
 Go in shoulder season if you can: late November for the maples, or the quiet green weeks of early June.

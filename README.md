@@ -46,7 +46,7 @@ Write in Markdown (`##` for headings, `>` for quotes, `-` for lists). Add photos
 - **Introduction** — `content/introduction.md` (photo: replace `static/images/profile.svg`)
 - **Destination descriptions** — `content/destinations/japan/_index.md` (create one per destination)
 - **Brand name, tagline, topics line** — `hugo.toml` (`title`, `params.heroLine1`, `params.heroLine2`, `params.heroSub`, `params.topics`)
-- **Colors and fonts** — CSS variables at the top of `static/css/main.css`
+- **Colors and fonts** — pastel beige design tokens (`--bg-primary`, `--bg-surface`, `--accent-primary`, `--accent-secondary`, …) at the top of `static/css/main.css`
 - **Cover art** — replace the SVG posters in `static/images/covers/` with real photos (same filenames, or update each entry's `cover` field)
 
 ## Local preview (optional)

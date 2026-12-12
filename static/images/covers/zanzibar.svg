@@ -7,13 +7,13 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="440" fill="url(#s)"/>
-  <circle cx="600" cy="440" r="120" fill="#B98A5E"/>
-  <circle cx="600" cy="440" r="150" fill="none" stroke="#B98A5E" stroke-opacity="0.3" stroke-width="16"/>
+  <circle cx="600" cy="440" r="120" fill="#D8A48F"/>
+  <circle cx="600" cy="440" r="150" fill="none" stroke="#D8A48F" stroke-opacity="0.3" stroke-width="16"/>
   <rect y="440" width="1200" height="190" fill="#2E2618"/>
-  <path d="M0 470 L1200 470" stroke="#8F8169" stroke-width="4" stroke-opacity="0.7"/>
-  <path d="M0 512 L1200 512" stroke="#8F8169" stroke-width="3" stroke-opacity="0.5"/>
-  <path d="M0 560 L1200 560" stroke="#8F8169" stroke-width="3" stroke-opacity="0.4"/>
-  <path d="M0 605 L1200 605" stroke="#8F8169" stroke-width="2" stroke-opacity="0.3"/>
+  <path d="M0 470 L1200 470" stroke="#7C8A7A" stroke-width="4" stroke-opacity="0.7"/>
+  <path d="M0 512 L1200 512" stroke="#7C8A7A" stroke-width="3" stroke-opacity="0.5"/>
+  <path d="M0 560 L1200 560" stroke="#7C8A7A" stroke-width="3" stroke-opacity="0.4"/>
+  <path d="M0 605 L1200 605" stroke="#7C8A7A" stroke-width="2" stroke-opacity="0.3"/>
   <path d="M470 170 L470 430 L650 430 Z" fill="#F5EEDF"/>
   <path d="M470 170 L470 430 L330 430 Z" fill="#E5DCC8"/>
   <path d="M380 440 Q520 500 680 440 Z" fill="#2E2618"/>
