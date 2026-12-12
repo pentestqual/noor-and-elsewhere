@@ -1,4 +1,4 @@
-/* The Wandering Journal — interactions */
+/* Noor & Elsewhere — interactions */
 (function () {
   'use strict';
   document.documentElement.classList.add('js');
@@ -30,7 +30,7 @@
 
   /* Composer */
   var BASE = (document.querySelector('meta[name="site-base"]') || {}).content || '/';
-  var REPO = 'pentestqual/wandering-journal';
+  var REPO = 'pentestqual/noor-and-elsewhere';
   var COVERS = ['default', 'welcome', 'ferry', 'zanzibar', 'patagonia', 'iceland', 'mexico', 'seoul', 'kyoto'];
 
   var modal = document.getElementById('composer');

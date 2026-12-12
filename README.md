@@ -2,7 +2,7 @@
 
 An independent editorial journal — the world, through a different lens. Travel, hotels, culture, places. Built with [Hugo](https://gohugo.io), deployed to GitHub Pages.
 
-**Live site:** https://pentestqual.github.io/wandering-journal/
+**Live site:** https://pentestqual.github.io/noor-and-elsewhere/
 
 ## How publishing works
 
@@ -54,10 +54,10 @@ Write in Markdown (`##` for headings, `>` for quotes, `-` for lists). Add photos
 ```sh
 pkg install hugo
 hugo server -D
-# open http://localhost:1313/wandering-journal/
+# open http://localhost:1313/noor-and-elsewhere/
 ```
 
 ## Moving the site later
 
-- **Custom domain** (e.g. `thewanderingjournal.com`): change `baseURL` in `hugo.toml`, add the domain in the repo's Settings → Pages, add a `CNAME` record at the registrar.
+- **Custom domain** (e.g. `noorandelsewhere.com`): change `baseURL` in `hugo.toml`, add the domain in the repo's Settings → Pages, add a `CNAME` record at the registrar.
 - **Transfer to another GitHub account**: repo Settings → General → Danger Zone → Transfer ownership. Publishing keeps working.

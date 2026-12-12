@@ -1,4 +1,4 @@
-baseURL = "https://pentestqual.github.io/wandering-journal/"
+baseURL = "https://pentestqual.github.io/noor-and-elsewhere/"
 locale = "en-us"
 title = "Noor & Elsewhere"
 enableRobotsTXT = true
@@ -17,7 +17,7 @@ paginate = 10
   heroSub = "An independent editorial journal."
   topics = ["Travel", "Hotels", "Culture", "Places"]
   introHeading = "Introduction"
-  destinationsIntro = "Every entry tagged with a place lands on its own page. Over time this becomes a map of everywhere the journal has wandered."
+  destinationsIntro = "Every entry tagged with a place lands on its own page. Over time this becomes a map of everywhere the journal has been."
 
 [menu]
   [[menu.main]]
